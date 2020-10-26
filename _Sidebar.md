@@ -1,11 +1,7 @@
 <details><summary>CLICK ME</summary>
     <p>
 
-    #### yes, even hidden code blocks!
-
-    ```python
-    print("hello world!")
-    ```
+    [ㅁㄴㅇㅁ](http://www.naver.com/)
 
     </p>
 </details>
