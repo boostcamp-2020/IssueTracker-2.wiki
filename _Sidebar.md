@@ -1,7 +1,7 @@
 <details><summary>CLICK ME</summary>
     <p>
 
-    [ㅁㄴㅇㅁ](http://www.naver.com/)
+    [줌 회의실2](https://zoom.us/j/99112576550?pwd=c1plRGRvalQ5djgyakJNWURGSjZCZz09)
 
     </p>
 </details>
