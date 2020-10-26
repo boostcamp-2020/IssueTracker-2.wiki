@@ -1,5 +1,12 @@
-<details><summary>CLICK ME</summary>
+<details><summary>그라운드 룰</summary>
 
-- [sdsds](https://zoom.us/j/99112576550?pwd=c1plRGRvalQ5djgyakJNWURGSjZCZz09)
+- 링크
+
+</details>
+
+
+<details><summary>오프라인 회의</summary>
+
+- 링크~~
 
 </details>
