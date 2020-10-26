@@ -1,8 +1,11 @@
-<ul>
-  <li>Top level page
-    <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
-</li>
-</ul>
+<details><summary>CLICK ME</summary>
+    <p>
+
+    #### yes, even hidden code blocks!
+
+    ```python
+    print("hello world!")
+    ```
+
+    </p>
+</details>
