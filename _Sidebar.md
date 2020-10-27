@@ -16,9 +16,9 @@
 
 </details>
 
-<details><summary>개발 진행 공유📌</summary>
+<details><summary>개발 진행 공유</summary>
 
-- [기록✏️🤮](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%EA%B0%9C%EB%B0%9C-%EC%A4%91-%EC%9D%B4%EC%8A%88)
+- [기록...✏️🤮](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EA%B3%B5%EC%9C%A0)
 
 </details>
 
