@@ -4,19 +4,19 @@
 
 </details>
 
-<details><summary>스크럼</summary>
+<details><summary>스크럼🗣</summary>
 
 - [Week1](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC--Week1)
 
 </details>
 
-<details><summary>개발 중 이슈</summary>
+<details><summary>개발 중 이슈📌</summary>
 
 - [야크쉐이빙 해본 경험을 <br> 적어보아요😇🔫](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%EA%B0%9C%EB%B0%9C-%EC%A4%91-%EC%9D%B4%EC%8A%88)
 
 </details>
 
-<details><summary>학습거리</summary>
+<details><summary>학습거리📝</summary>
 
 - [💡](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%ED%95%99%EC%8A%B5%EA%B1%B0%EB%A6%AC)
 
