@@ -23,9 +23,9 @@
 
 </details>
 
-<details><summary>데이터베이스 스키마😺</summary>
+<details><summary>데이터베이스💾 </summary>
 
-- [데이터베이스 스키마](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%8A%A4%ED%82%A4%EB%A7%88)
+- [ERD](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%8A%A4%ED%82%A4%EB%A7%88)
 
 </details>
 
