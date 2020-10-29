@@ -23,6 +23,12 @@
 
 </details>
 
+<details><summary>데이터베이스 스키마😺</summary>
+
+- [데이터베이스 스키마](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%8A%A4%ED%82%A4%EB%A7%88)
+
+</details>
+
 <details><summary>학습거리📝</summary>
 
 - [💡](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%ED%95%99%EC%8A%B5%EA%B1%B0%EB%A6%AC)
