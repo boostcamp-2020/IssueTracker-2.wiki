@@ -4,6 +4,8 @@
 
 </details>
 
+***
+
 <details><summary>스크럼 🗣</summary>
 
 - [Week1](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC--Week1)
@@ -21,6 +23,15 @@
 - [10월 30일]()
 
 </details>
+
+<details><summary>오프라인 회의</summary>
+
+- [10월 26일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%5BWeek1%5D-10%EC%9B%94-26%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
+- [10월 29일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%5BWeek1%5D-10%EC%9B%94-29%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
+
+</details>
+
+***
 
 <details><summary>개발 중 이슈 📌</summary>
 
@@ -46,12 +57,4 @@
 - [💡](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%ED%95%99%EC%8A%B5%EA%B1%B0%EB%A6%AC)
 - [passport-github](https://github.com/boostcamp-2020/IssueTracker-2/wiki/OAuth-%EA%B3%BC%EC%A0%95)
 - [svg연습](https://github.com/boostcamp-2020/IssueTracker-2/wiki/SVG-%EC%97%B0%EC%8A%B5)
-</details>
-
-
-<details><summary>오프라인 회의</summary>
-
-- [10월 26일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%5BWeek1%5D-10%EC%9B%94-26%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
-- [10월 29일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%5BWeek1%5D-10%EC%9B%94-29%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
-
 </details>
