@@ -5,3 +5,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>[S054조송주](https://github.com/songjucho)</strong> 
 <br>
 ![githubID](https://user-images.githubusercontent.com/49441876/97608232-6856e680-1a55-11eb-8ee9-f03cf0c7457f.gif)
+
+![github-id-1](https://user-images.githubusercontent.com/49441876/97657397-15108280-1aad-11eb-9428-8fee389d6c36.gif)
+
+![github-id-2](https://user-images.githubusercontent.com/49441876/97657403-1b9efa00-1aad-11eb-8bdb-2b9c19c28a59.gif)
+
+![github-id-3](https://user-images.githubusercontent.com/49441876/97657408-1cd02700-1aad-11eb-9594-75c11ea6277c.gif)
