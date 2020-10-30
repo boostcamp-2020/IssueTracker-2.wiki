@@ -10,6 +10,8 @@
 
 - [ERD](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%8A%A4%ED%82%A4%EB%A7%88)
 
+<br>
+
 자세한 사항은 오른쪽 사이드 바를 참고해주세요!
 
 
