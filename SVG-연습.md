@@ -4,6 +4,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>[S023서명렬](https://github.com/fElix-MR)</strong>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>[S054조송주](https://github.com/songjucho)</strong> 
 <br>
+
 ![githubID](https://user-images.githubusercontent.com/49441876/97608232-6856e680-1a55-11eb-8ee9-f03cf0c7457f.gif)
 
 ![github-id-1](https://user-images.githubusercontent.com/49441876/97657397-15108280-1aad-11eb-9428-8fee389d6c36.gif)
