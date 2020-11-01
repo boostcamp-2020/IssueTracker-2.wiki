@@ -59,5 +59,5 @@
 - [💡](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%ED%95%99%EC%8A%B5%EA%B1%B0%EB%A6%AC)
 - [passport-github](https://github.com/boostcamp-2020/IssueTracker-2/wiki/OAuth-%EA%B3%BC%EC%A0%95)
 - [svg연습](https://github.com/boostcamp-2020/IssueTracker-2/wiki/SVG-%EC%97%B0%EC%8A%B5)
-- [react-markdown] (https://github.com/boostcamp-2020/IssueTracker-2/wiki/react-markdown)
+- [react-markdown](https://github.com/boostcamp-2020/IssueTracker-2/wiki/react-markdown)
 </details>
