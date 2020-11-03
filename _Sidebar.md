@@ -77,6 +77,11 @@
 
 <details><summary>[iOS] 학습거리 📝</summary>
 
-- [💡](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%ED%95%99%EC%8A%B5%EA%B1%B0%EB%A6%AC)
+- [MVVM](https://github.com/boostcamp-2020/IssueTracker-2/wiki/MVVM)
+- [UIMenuController 작동 메소드 구조](https://github.com/boostcamp-2020/IssueTracker-2/wiki/UIMenuController-%EC%9E%91%EB%8F%99-%EB%A9%94%EC%86%8C%EB%93%9C-%EA%B5%AC%EC%A1%B0)
+- [Strong Reference Cycle](https://github.com/boostcamp-2020/IssueTracker-2/wiki/Strong-Reference-Cycle)
+- [MarkdownView](https://github.com/boostcamp-2020/IssueTracker-2/wiki/MarkdownView)
+- [didset / willset](https://github.com/boostcamp-2020/IssueTracker-2/wiki/didset---willset)
+- [Apple OAuth](https://github.com/boostcamp-2020/IssueTracker-2/wiki/Apple-OAuth)
 
 </details>
