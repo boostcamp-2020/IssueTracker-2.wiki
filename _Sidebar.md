@@ -54,6 +54,8 @@
 </details>
 
 <details><summary>개발 진행 공유 😺</summary>
+
+- [API 명세서](https://github.com/boostcamp-2020/IssueTracker-2/wiki/OpenAPI-Specification)
 - [스프린트 백로그](https://docs.google.com/spreadsheets/d/1X5dBBIllFMjnaLvKmocZAZ3RWysQW1DdZlQlCsELIT0/edit#gid=1554475908)
 - [DB 설정](https://github.com/boostcamp-2020/IssueTracker-2/wiki/DB-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
 - [기록...✍️](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EA%B3%B5%EC%9C%A0)
