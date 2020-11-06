@@ -40,6 +40,7 @@
 - [11월 02일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%5BWeek2%5D-11%EC%9B%94-02%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
 
 </details>
+
 <details><summary>스프린트 계획 회의</summary>
 
 - [11월 2일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/11%EC%9B%94-2%EC%9D%BC-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
@@ -77,6 +78,7 @@
 - [svg연습](https://github.com/boostcamp-2020/IssueTracker-2/wiki/SVG-%EC%97%B0%EC%8A%B5)
 - [react-markdown](https://github.com/boostcamp-2020/IssueTracker-2/wiki/react-markdown)
 - [VSCode debug](https://github.com/boostcamp-2020/IssueTracker-2/wiki/VSCode-Debugging-tool-%EC%9D%B4%EC%9A%A9%EB%B2%95)
+
 </details>
 
 <details><summary>[iOS] 학습거리 📝</summary>
