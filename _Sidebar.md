@@ -35,7 +35,7 @@
 
 - [10월 26일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%5BWeek1%5D-10%EC%9B%94-26%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
 - [10월 29일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%5BWeek1%5D-10%EC%9B%94-29%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
-- [11월 2일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%5BWeek2%5D-11%EC%9B%94-2%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
+- [11월 02일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%5BWeek2%5D-11%EC%9B%94-2%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
 
 </details>
 <details><summary>스프린트 계획 회의</summary>
