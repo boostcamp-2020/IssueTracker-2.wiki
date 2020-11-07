@@ -15,7 +15,7 @@
 
 위의 링크를 참고하여 해당 라이브러리를 사용하기 위한 base 코드를 작성한다.
 
-1️⃣ front에서 깃허브 로그인을 위한 버튼 클릭시 서버/auth/github으로 URL변경
+1️⃣ front에서 깃허브 로그인을 위한 버튼 클릭시 서버/auth/github으로 URL요청
 
 2️⃣ Github의 developer settings의 OAuth Apps를 잘 설정하였다면, Github 인증 화면 제공
 
@@ -29,5 +29,20 @@
 
 
 
+
+
+<h3>📌 iOS요청 시 redirect (🙏🏻 IssueTracker 1팀의 도움을 받아 해결하였습니다.)</h3>
+
+[Request Header](https://www.zerocho.com/category/HTTP/post/5b3ba2d0b3dabd001b53b9db)
+
+request message의 header에 있는 user-agent는 요청을 보내는 클라이언트의 OS 및 기기정보등을 담고 있다.
+
+물론 이 user-agent값은 request message를 보낼때 수정하여 보낼 수 있다.
+
+하지만, 대부분의 요청시 user-agent를 수정하지 않기 때문에 해당 값을 이용하여 웹의 요청인지 iOS의 요청인지를 분기처리 할 수 있었다.
+
+즉, req.headers['user-agent'].includes('iPhone')를 통해 iOS의 요청임을 걸러낼 수 있었고
+
+iOS에서 정해준 앱경로에 맞게 redirect 처리를 할 수 있었다. 
 
 
