@@ -1,5 +1,7 @@
 # Passport 공식문서 정리
 
+http://www.passportjs.org/docs/
+
 - #### `Custom Callback`
 - 내장 옵션이 인증 요청을 처리하기에 충분하지 않은 경우 Custom Callback(사용자 정의 콜백)을 통해 처리 할 수 있다.
 - Passport는 세션을 지원하는데 우리 프로젝트에서는 토큰을 사용하기 때문에 세션을 비활성화 해야 한다. Custom Callback에서는 req.login()을 호출하지 않으면 된다.
