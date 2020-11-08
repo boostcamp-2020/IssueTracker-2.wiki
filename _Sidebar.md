@@ -80,7 +80,7 @@
 - [svg연습](https://github.com/boostcamp-2020/IssueTracker-2/wiki/SVG-%EC%97%B0%EC%8A%B5)
 - [react-markdown](https://github.com/boostcamp-2020/IssueTracker-2/wiki/react-markdown)
 - [VSCode debug](https://github.com/boostcamp-2020/IssueTracker-2/wiki/VSCode-Debugging-tool-%EC%9D%B4%EC%9A%A9%EB%B2%95)
-
+- [JWT](https://github.com/boostcamp-2020/IssueTracker-2/wiki/JWT)
 </details>
 
 <details><summary>[iOS] 학습거리 📝</summary>
