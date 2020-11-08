@@ -79,7 +79,7 @@
 - [svg연습](https://github.com/boostcamp-2020/IssueTracker-2/wiki/SVG-%EC%97%B0%EC%8A%B5)
 - [react-markdown](https://github.com/boostcamp-2020/IssueTracker-2/wiki/react-markdown)
 - [VSCode debug](https://github.com/boostcamp-2020/IssueTracker-2/wiki/VSCode-Debugging-tool-%EC%9D%B4%EC%9A%A9%EB%B2%95)
-
+- [Passport 공식문서 정리](https://github.com/boostcamp-2020/IssueTracker-2/wiki/Passport-%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C-%EC%A0%95%EB%A6%AC)
 </details>
 
 <details><summary>[iOS] 학습거리 📝</summary>
