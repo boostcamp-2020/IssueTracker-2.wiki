@@ -7,4 +7,4 @@
 - 사용한 옵션
     - `algorithm` : 기본값 HS256
     - `expiresIn` : 토큰 만료(ex. 60, 2 days, 10h, 7d)
-    - `subject` :
+    - `subject` : 토큰 제목
