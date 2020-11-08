@@ -63,7 +63,7 @@
 - [API 명세서](https://github.com/boostcamp-2020/IssueTracker-2/wiki/OpenAPI-Specification)
 - [스프린트 백로그](https://docs.google.com/spreadsheets/d/1X5dBBIllFMjnaLvKmocZAZ3RWysQW1DdZlQlCsELIT0/edit#gid=1554475908)
 - [DB 설정](https://github.com/boostcamp-2020/IssueTracker-2/wiki/DB-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
-- [프로젝트 구조 및 설정](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EB%B0%8F-%EC%84%A4%EC%A0%95(%EC%88%98%EC%A0%95-%ED%95%84%EC%9A%94))
+- [프로젝트 구조 및 설정](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EB%B0%8F-%EC%84%A4%EC%A0%95(%EC%88%98%EC%A0%95-%ED%95%84%EC%9A%94)
 
 </details>
 
