@@ -21,7 +21,7 @@
 - [10월 30일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/10%EC%9B%94-30%EC%9D%BC-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 - [WEB 11월 6일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/%5Bweb%5D-11%EC%9B%94-6%EC%9D%BC-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 - [iOS 11월 6일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/11%EC%9B%94-6%EC%9D%BC)
-
+- [iOS 11월 13일](https://github.com/boostcamp-2020/IssueTracker-2/wiki/11%EC%9B%94-13%EC%9D%BC-iOS-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 </details>
 
 <details><summary>팀 회고</summary>
